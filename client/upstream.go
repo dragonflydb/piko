@@ -8,7 +8,7 @@ import (
 	"net/url"
 	"time"
 
-	"github.com/andydunstall/yamux"
+	"github.com/dragonflydb/yamux"
 	"go.uber.org/zap"
 
 	"github.com/andydunstall/piko/pkg/backoff"
