@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"sync"
 
-	"github.com/andydunstall/yamux"
+	"github.com/dragonflydb/yamux"
 	"github.com/gin-gonic/gin"
 	"github.com/gorilla/websocket"
 	"go.uber.org/zap"

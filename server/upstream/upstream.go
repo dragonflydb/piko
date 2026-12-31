@@ -5,7 +5,7 @@ import (
 	"errors"
 	"net"
 
-	"github.com/andydunstall/yamux"
+	"github.com/dragonflydb/yamux"
 
 	"github.com/andydunstall/piko/server/cluster"
 )

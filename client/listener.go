@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"net"
 
-	"github.com/andydunstall/yamux"
+	"github.com/dragonflydb/yamux"
 	"go.uber.org/zap"
 )
 
