@@ -29,8 +29,21 @@ type logHeaderFilter struct {
 	blockList map[string]struct{}
 }
 
+// defaultBlockedHeaders are redacted when neither an allow list nor a block
+// list is configured. An allow list is the way to log one of them again.
+var defaultBlockedHeaders = []string{
+	"Authorization",
+	"Proxy-Authorization",
+	"Cookie",
+	"Set-Cookie",
+}
+
 func newLogHeaderFilter(allowList []string, blockList []string) logHeaderFilter {
 	var filter logHeaderFilter
+	if len(allowList) == 0 && len(blockList) == 0 {
+		blockList = defaultBlockedHeaders
+	}
+
 	if len(allowList) > 0 {
 		filter.allowList = make(map[string]struct{})
 		for _, header := range allowList {
